@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* TOP TEXT */
+.top-text {
+    position: fixed;
+    top: 15px;
+    width: 100%;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+/* Greeting paragraph */
+.wish-para {
+    position: relative;
+    margin-top: 70px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #f1f1f1;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 2;
+}
+
+.sticker {
+    display: inline-block;
+    font-size: 22px;
+    margin: 0 4px;
+    animation: floatSticker 3s ease-in-out infinite;
+}
+
+/* Simple floating animation for stickers */
+@keyframes floatSticker {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+
+/* Santa Image in Card */
+.santa-img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.18);
+    padding: 30px;
+    border-radius: 20px;
+    width: 360px;
+    text-align: center;
+    z-index: 2;
+}
+
+.subtitle {
+    margin-bottom: 15px;
+}
+
+.boxes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.wish-btn {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.3);
+    color: white;
+    transition: 0.3s;
+}
+
+.wish-btn:hover {
+    background: rgba(255,255,255,0.5);
+    transform: scale(1.05);
+}
+
+#wishText {
+    margin-top: 10px;
+    font-size: 16px;
+    min-height: 28px;
+}
+
+.signature {
+    margin-top: 12px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* 🎄 BACKGROUND SNOW ANIMATION */
+.snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(white 1px, transparent 1px);
+    background-size: 60px 60px, 100px 100px, 150px 150px;
+    animation: snowFall 15s linear infinite;
+    z-index: 1;
+    opacity: 0.7;
+}
+
+@keyframes snowFall {
+    from {
+        background-position: 0 0, 0 0, 0 0;
+    }
+    to {
+        background-position: 0 800px, 0 1200px, 0 1600px;
+    }
+}
